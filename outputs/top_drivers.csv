@@ -1,0 +1,16 @@
+driver_id,driver_name,city,driver_rating,total_rides,completed,earnings,avg_cust_rating
+167,Peter Kapoor,Mumbai,4.02,49,43,19772.24,3.82
+121,Amara Upadhyay,Hyderabad,4.92,47,44,19476.11,3.85
+292,Samarth Lalla,Jaipur,4.39,47,43,19401.69,4.02
+443,Lekha Grover,Pune,4.26,48,42,19363.19,4.1
+773,Lakshmi Bahl,Jaipur,4.72,55,42,19045.94,4.0
+512,Isaac Sur,Ahmedabad,4.92,52,47,18887.85,4.06
+191,Tara Sathe,Jaipur,4.19,54,49,18739.68,4.0
+761,Yashasvi Banik,Pune,3.91,47,40,17511.94,4.0
+321,Simon Sagar,Jaipur,4.38,52,40,16926.63,4.02
+52,Janaki Sarna,Mumbai,4.73,46,38,16875.91,3.96
+30,Upma Kamdar,Mumbai,4.58,44,39,16653.84,4.07
+162,Qabil Rajagopalan,Delhi,3.97,46,39,16597.8,4.02
+697,Wyatt Pall,Chennai,4.56,43,36,16496.32,3.92
+287,Ira Sarraf,Bengaluru,4.59,46,41,16493.96,4.08
+405,Dayamai Atwal,Hyderabad,4.06,52,47,16467.76,4.05
